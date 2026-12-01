@@ -1,0 +1,6 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pitch-oracle-premier-league",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./web/dist", "not_found_handling": "single-page-application" }
+}
