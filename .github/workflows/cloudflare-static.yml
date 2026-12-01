@@ -20,14 +20,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: web/package-lock.json
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: python -m pip install pandas
       - run: python scripts/export_static_site.py
-      - run: npm ci
+      - run: npm install
         working-directory: web
       - run: npm run build
         working-directory: web
