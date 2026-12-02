@@ -107,9 +107,9 @@ jobs:
     needs: build-and-validate
     permissions:
       contents: read
-    uses: gmalbert/pitch-oracle-core/.github/workflows/static-react-consumer.yml@9f57264357bc492ff0e1c101a09173f9c7ace304
+    uses: gmalbert/pitch-oracle-core/.github/workflows/static-react-consumer.yml@3c2cf4ca1971719c384318526dc86d179c24033a
     with:
-      frontend_ref: 9f57264357bc492ff0e1c101a09173f9c7ace304
+      frontend_ref: 3c2cf4ca1971719c384318526dc86d179c24033a
       publish: ${{ github.ref_name == github.event.repository.default_branch }}
     secrets:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
