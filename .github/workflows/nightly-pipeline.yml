@@ -102,3 +102,15 @@ jobs:
             echo "git push failed; retrying in ${delay}s (attempt $((attempt + 1))/5)" >&2
             sleep "$delay"
           done
+
+  publish-static-site:
+    needs: build-and-validate
+    permissions:
+      contents: read
+    uses: gmalbert/pitch-oracle-core/.github/workflows/static-react-consumer.yml@7ceea8e5fe38aa03505bcd29db60d4f30103b5cb
+    with:
+      frontend_ref: 7ceea8e5fe38aa03505bcd29db60d4f30103b5cb
+      publish: ${{ github.ref_name == github.event.repository.default_branch }}
+    secrets:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
