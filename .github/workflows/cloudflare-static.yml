@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   build:
-    uses: gmalbert/pitch-oracle-core/.github/workflows/static-react-consumer.yml@3c2cf4ca1971719c384318526dc86d179c24033a
+    uses: gmalbert/pitch-oracle-core/.github/workflows/static-react-consumer.yml@7d899052fe0f749a3afcbb7102729c8910ef18d2
     with:
-      frontend_ref: 3c2cf4ca1971719c384318526dc86d179c24033a
+      frontend_ref: 7d899052fe0f749a3afcbb7102729c8910ef18d2
