@@ -1,1 +1,1 @@
-pitch-oracle-core[consumer] @ git+https://github.com/gmalbert/pitch-oracle-core.git@7b58b67b1475f4cfe4fd0d817d0cf286bb5c6476
+pitch-oracle-core[consumer] @ git+https://github.com/gmalbert/pitch-oracle-core.git@7b58b673d6a7facf8dcc199ce13c0ce5f40a123a
