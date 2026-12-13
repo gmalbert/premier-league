@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { getPredictions, riskBandFor } from "../api.js";
-import { DownloadCsv, Expander, Metrics, RadioFilter, Select, Table } from "../components.jsx";
+import { DownloadCsv, Expander, Metrics, PageHeader, RadioFilter, Select, Table } from "../components.jsx";
 import { commentaryLines, integer, number, percent } from "../format.jsx";
 
 const RISK_OPTIONS = ["All matches", "Low risk", "Moderate risk", "High risk", "Critical risk"];
@@ -36,10 +36,7 @@ export default function Predictions({ manifest }) {
   if (!data.matches.length) {
     return (
       <div>
-        <h1>Predictions</h1>
-        <p className="page-caption">
-          {manifest?.league?.display_name ?? "League"} · Upcoming matches, probabilities, and risk
-        </p>
+        <PageHeader manifest={manifest} title="Predictions" />
         <div className="empty-state">No upcoming prediction cache is available yet.</div>
       </div>
     );
@@ -86,10 +83,7 @@ export default function Predictions({ manifest }) {
 
   return (
     <div>
-      <h1>Predictions</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Upcoming matches, probabilities, and risk
-      </p>
+      <PageHeader manifest={manifest} title="Predictions" />
 
       <Select
         label="Team"

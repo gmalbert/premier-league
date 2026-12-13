@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getModelLab } from "../api.js";
-import { Metrics, Table } from "../components.jsx";
+import { Metrics, PageHeader, Table } from "../components.jsx";
 import { number, percent, shortDate } from "../format.jsx";
 
 export default function ModelLab({ manifest }) {
@@ -49,10 +49,7 @@ export default function ModelLab({ manifest }) {
 
   return (
     <div>
-      <h1>Model Lab</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Performance and feature inspection
-      </p>
+      <PageHeader manifest={manifest} title="Model Lab" />
       {body}
     </div>
   );

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getOverview } from "../api.js";
-import { Metrics, Table } from "../components.jsx";
+import { Metrics, PageHeader, Table } from "../components.jsx";
 import { shortDate } from "../format.jsx";
 
 export default function Overview({ manifest }) {
@@ -22,13 +22,7 @@ export default function Overview({ manifest }) {
 
   return (
     <div>
-      <div className="page-header">
-        {manifest?.league?.logo ? <img className="page-logo" src={manifest.league.logo} alt="" /> : null}
-        <h1>{manifest?.league?.display_name ?? "League"} — Overview</h1>
-      </div>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Fixtures, dataset coverage, and refresh status
-      </p>
+      <PageHeader manifest={manifest} title="Overview" />
 
       <Metrics
         items={[

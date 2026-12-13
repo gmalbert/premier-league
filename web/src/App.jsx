@@ -42,30 +42,28 @@ export default function App() {
     <BrowserRouter>
       <div className="app-shell">
         <aside className="sidebar">
-          <div className="sidebar-nav">
-            {NAV.map((section) => (
-              <div key={section.group} className="nav-section">
-                {section.group ? <div className="nav-section-label">{section.group}</div> : null}
-                {section.items.map((item) => (
-                  <NavLink
-                    key={item.to}
-                    to={item.to}
-                    end={item.end}
-                    className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
-                  >
-                    <span>{item.icon}</span>
-                    <span className="nav-text">{item.title}</span>
-                  </NavLink>
-                ))}
-              </div>
-            ))}
-          </div>
+          {NAV.map((section) => (
+            <div key={section.group} className="nav-section">
+              {section.group ? <div className="nav-section-label">{section.group}</div> : null}
+              {section.items.map((item) => (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  end={item.end}
+                  className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
+                >
+                  <span>{item.icon}</span>
+                  <span className="nav-text">{item.title}</span>
+                </NavLink>
+              ))}
+            </div>
+          ))}
           {manifest?.league?.sidebar_logo ? (
-            <div className="sidebar-footer">
+            <div className="sidebar-logo-block">
               <img src={manifest.league.sidebar_logo} alt="Pitch Oracle" />
             </div>
           ) : (
-            <div className="sidebar-footer">
+            <div className="sidebar-logo-block">
               <span className="sidebar-brand-text">⚽ Pitch Oracle</span>
             </div>
           )}

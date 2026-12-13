@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getStatistics } from "../api.js";
-import { Metrics, Table } from "../components.jsx";
+import { Metrics, PageHeader, Table } from "../components.jsx";
 import { integer, percent } from "../format.jsx";
 
 export default function Statistics({ manifest }) {
@@ -14,10 +14,7 @@ export default function Statistics({ manifest }) {
   if (!data.available) {
     return (
       <div>
-        <h1>Statistics</h1>
-        <p className="page-caption">
-          {manifest?.league?.display_name ?? "League"} · League, team, and referee analysis
-        </p>
+        <PageHeader manifest={manifest} title="Statistics" />
         <div className="empty-state">Statistics will appear when historical data is available.</div>
       </div>
     );
@@ -25,10 +22,7 @@ export default function Statistics({ manifest }) {
 
   return (
     <div>
-      <h1>Statistics</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · League, team, and referee analysis
-      </p>
+      <PageHeader manifest={manifest} title="Statistics" />
 
       <Metrics
         items={[

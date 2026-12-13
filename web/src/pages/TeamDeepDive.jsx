@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { getTeam, getTeamCatalog } from "../api.js";
-import { Expander, Metrics, Select, Table } from "../components.jsx";
+import { Expander, Metrics, PageHeader, Select, Table } from "../components.jsx";
 import { integer, number, shortDate, signed } from "../format.jsx";
 
 const FORMATTERS = {
@@ -52,10 +52,7 @@ export default function TeamDeepDive({ manifest }) {
 
   return (
     <div>
-      <h1>Team Deep Dive</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Form, scoring, and historical performance
-      </p>
+      <PageHeader manifest={manifest} title="Team Deep Dive" />
 
       <Select
         label="Select a team"

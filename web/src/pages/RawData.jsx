@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getRawData } from "../api.js";
-import { Table } from "../components.jsx";
+import { PageHeader, Table } from "../components.jsx";
 import { timestamp } from "../format.jsx";
 
 export default function RawData({ manifest }) {
@@ -14,10 +14,7 @@ export default function RawData({ manifest }) {
 
   return (
     <div>
-      <h1>Raw Data</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Source files and cache inspection
-      </p>
+      <PageHeader manifest={manifest} title="Raw Data" />
       <Table
         columns={[
           { key: "name", label: "File" },

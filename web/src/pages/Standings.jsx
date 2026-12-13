@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { getStandings } from "../api.js";
-import { Table } from "../components.jsx";
+import { PageHeader, Table } from "../components.jsx";
 
 export default function Standings({ manifest }) {
   const [data, setData] = useState(null);
@@ -26,10 +26,7 @@ export default function Standings({ manifest }) {
 
   return (
     <div>
-      <h1>Standings</h1>
-      <p className="page-caption">
-        {manifest?.league?.display_name ?? "League"} · Current league table
-      </p>
+      <PageHeader manifest={manifest} title="Standings" />
       <Table
         columns={columns}
         rows={data.table}
