@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T14:07:07.244124+00:00",
+  "source_revision": null,
+  "league": {
+    "key": "epl",
+    "display_name": "Premier League",
+    "theme": {
+      "primary": "#1554a6",
+      "primary_dark": "#0d2f5f",
+      "sidebar": "#f1f4f8",
+      "page": "#ffffff",
+      "border": "#d9e0e8",
+      "muted": "#64748b"
+    },
+    "logo": "/data/logo.png",
+    "sidebar_logo": null
+  },
+  "pages": {
+    "overview": {
+      "url": "/data/overview.json",
+      "bytes": 10664,
+      "sha256": "0b0d8182cafee40908eeed91c2e7778ed4dff76688327b1cca9974db00686759"
+    },
+    "predictions": {
+      "url": "/data/predictions.json",
+      "bytes": 105955,
+      "sha256": "ef855a211b18ba2a98d7b7a759479d57a4a213f19bb7b304643c9b1459875b8c"
+    },
+    "standings": {
+      "url": "/data/standings.json",
+      "bytes": 3073,
+      "sha256": "032fcda5c7e8a5cee97cae5c8799b927a7b556ace9cdfe24e4d5c38b2566b32e"
+    },
+    "statistics": {
+      "url": "/data/statistics.json",
+      "bytes": 779,
+      "sha256": "384570287db980a25a4857a0aee2ede2f2f0933f4b930c188b6336c54c9275ce"
+    },
+    "model-lab": {
+      "url": "/data/model-lab.json",
+      "bytes": 2443,
+      "sha256": "43044f3e2d292ce21093e8759fe0f852cabaa3ff67ba7b8d89c89be2dab7a0b9"
+    },
+    "raw-data": {
+      "url": "/data/raw-data.json",
+      "bytes": 1422,
+      "sha256": "ed16367d57f3f53bde8c9d1d0b16bfae934add4989af5d8796af97dca7b3c7ca"
+    },
+    "teams": {
+      "url": "/data/teams.json",
+      "count": 27
+    }
+  }
+}

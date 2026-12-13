@@ -1,0 +1,14 @@
+# Cloudflare Pages headers for the Pitch Oracle static build.
+# Vite copies this file from public/ into dist/ at build time.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Hashed build assets never change for a given URL.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The manifest names the other payloads; revalidate on every visit.
+/data/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate

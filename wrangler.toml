@@ -1,0 +1,7 @@
+# Cloudflare Pages build configuration for the Git-connected Pitch Oracle
+# EPL project. Pages reads this file for the settings it supports; the build
+# command and root directory are dashboard settings.
+
+name = "pitch-oracle-epl"
+compatibility_date = "2026-12-13"
+pages_build_output_dir = "web/dist"
