@@ -25,9 +25,17 @@ body {
   background: var(--sidebar);
   border-right: 1px solid var(--border);
   padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
 }
-.sidebar-logo { display: block; margin: 0 auto 0.75rem; width: 150px; }
-.sidebar-brand { text-align: center; font-weight: 700; color: var(--primary-dark); margin-bottom: 1rem; }
+.sidebar-nav { flex: 1; }
+.sidebar-footer {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+.sidebar-footer img { max-width: 130px; height: auto; }
+.sidebar-brand-text { font-weight: 700; color: var(--primary-dark); font-size: 0.9rem; }
 .nav-section { margin-bottom: 0.5rem; }
 .nav-section-label {
   font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em;

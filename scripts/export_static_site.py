@@ -724,10 +724,7 @@ def main() -> int:
                 "muted": LEAGUE_CONFIG.theme.muted,
             },
             "logo": "/data/logo.png" if (data_dir / "logo.png").exists() else None,
-            "sidebar_logo": (
-                "/data/logo_no_words.png"
-                if (data_dir / "logo_no_words.png").exists() else None
-            ),
+            "sidebar_logo": "/data/logo.png" if (data_dir / "logo.png").exists() else None,
         },
         "pages": pages,
     }

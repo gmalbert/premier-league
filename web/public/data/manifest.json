@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:07:07.244124+00:00",
+  "generated_at": "2026-12-13T14:55:11.439518+00:00",
   "source_revision": null,
   "league": {
     "key": "epl",
@@ -14,7 +14,7 @@
       "muted": "#64748b"
     },
     "logo": "/data/logo.png",
-    "sidebar_logo": null
+    "sidebar_logo": "/data/logo.png"
   },
   "pages": {
     "overview": {

@@ -42,27 +42,33 @@ export default function App() {
     <BrowserRouter>
       <div className="app-shell">
         <aside className="sidebar">
+          <div className="sidebar-nav">
+            {NAV.map((section) => (
+              <div key={section.group} className="nav-section">
+                {section.group ? <div className="nav-section-label">{section.group}</div> : null}
+                {section.items.map((item) => (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    end={item.end}
+                    className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
+                  >
+                    <span>{item.icon}</span>
+                    <span className="nav-text">{item.title}</span>
+                  </NavLink>
+                ))}
+              </div>
+            ))}
+          </div>
           {manifest?.league?.sidebar_logo ? (
-            <img className="sidebar-logo" src={manifest.league.sidebar_logo} alt="Pitch Oracle" />
-          ) : (
-            <div className="sidebar-brand">⚽ Pitch Oracle</div>
-          )}
-          {NAV.map((section) => (
-            <div key={section.group} className="nav-section">
-              {section.group ? <div className="nav-section-label">{section.group}</div> : null}
-              {section.items.map((item) => (
-                <NavLink
-                  key={item.to}
-                  to={item.to}
-                  end={item.end}
-                  className={({ isActive }) => `nav-link${isActive ? " active" : ""}`}
-                >
-                  <span>{item.icon}</span>
-                  <span className="nav-text">{item.title}</span>
-                </NavLink>
-              ))}
+            <div className="sidebar-footer">
+              <img src={manifest.league.sidebar_logo} alt="Pitch Oracle" />
             </div>
-          ))}
+          ) : (
+            <div className="sidebar-footer">
+              <span className="sidebar-brand-text">⚽ Pitch Oracle</span>
+            </div>
+          )}
         </aside>
         <main className="main-content">
           <Routes>
