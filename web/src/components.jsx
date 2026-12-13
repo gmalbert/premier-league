@@ -1,26 +1,23 @@
 import { useEffect } from "react";
 
-/** Page header with the league logo, matching the overview page. */
+/** Page header. The logo lives in the sidebar, not duplicated here. */
 export function PageHeader({ manifest, title }) {
   const league = manifest?.league;
   return (
-    <div className="page-header">
-      {league?.logo ? <img className="page-logo" src={league.logo} alt="" /> : null}
-      <div>
-        <h1>{title}</h1>
-        <p className="page-caption">
-          {league?.display_name ?? "League"}
-          {" · "}
-          {title === "Overview" ? "Fixtures, dataset coverage, and refresh status"
-            : title === "Predictions" ? "Upcoming matches, probabilities, and risk"
-            : title === "Standings" ? "Current league table"
-            : title === "Team Deep Dive" ? "Form, scoring, and historical performance"
-            : title === "Statistics" ? "League, team, and referee analysis"
-            : title === "Model Lab" ? "Performance and feature inspection"
-            : title === "Raw Data" ? "Source files and cache inspection"
-            : ""}
-        </p>
-      </div>
+    <div>
+      <h1>{title}</h1>
+      <p className="page-caption">
+        {league?.display_name ?? "League"}
+        {" · "}
+        {title === "Overview" ? "Fixtures, dataset coverage, and refresh status"
+          : title === "Predictions" ? "Upcoming matches, probabilities, and risk"
+          : title === "Standings" ? "Current league table"
+          : title === "Team Deep Dive" ? "Form, scoring, and historical performance"
+          : title === "Statistics" ? "League, team, and referee analysis"
+          : title === "Model Lab" ? "Performance and feature inspection"
+          : title === "Raw Data" ? "Source files and cache inspection"
+          : ""}
+      </p>
     </div>
   );
 }
