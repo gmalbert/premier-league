@@ -45,13 +45,18 @@ export function Table({ columns, rows, rowClass, empty }) {
   if (!rows.length) {
     return <div className="empty-state">{empty ?? "Nothing to display."}</div>;
   }
+  const alignClass = (column) => (column.align === "right" ? "right" : undefined);
   return (
     <div className="table-wrap">
       <table>
         <thead>
           <tr>
             {columns.map((column) => (
-              <th key={column.key} style={column.width ? { width: column.width } : undefined}>
+              <th
+                key={column.key}
+                className={alignClass(column)}
+                style={column.width ? { width: column.width } : undefined}
+              >
                 {column.label}
               </th>
             ))}
@@ -61,7 +66,7 @@ export function Table({ columns, rows, rowClass, empty }) {
           {rows.map((row, index) => (
             <tr key={index} className={rowClass ? rowClass(row) : undefined}>
               {columns.map((column) => (
-                <td key={column.key} style={column.align ? { textAlign: column.align } : undefined}>
+                <td key={column.key} className={alignClass(column)}>
                   {column.format ? column.format(row) : (row[column.key] ?? "—")}
                 </td>
               ))}

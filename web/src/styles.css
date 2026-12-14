@@ -68,13 +68,18 @@ h2 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; color: var(--primary-dark); }
 
 /* ── Tables ───────────────────────────────────────────────────────── */
 .table-wrap { overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
-table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.82rem; }
 thead th {
-  position: sticky; top: 0; background: var(--sidebar); text-align: left;
-  padding: 0.5rem 0.7rem; border-bottom: 2px solid var(--border);
-  white-space: nowrap; color: var(--primary-dark);
+  position: sticky; top: 0; background: var(--sidebar);
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  white-space: nowrap; color: var(--primary-dark); font-weight: 600;
 }
-tbody td { padding: 0.42rem 0.7rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+tbody td {
+  padding: 0.28rem 0.5rem;
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
 tbody tr:hover { background: rgba(21, 84, 166, 0.05); }
 tr.risk-low td { background-color: #d4edda; color: #155724; }
 tr.risk-moderate td { background-color: #fff3cd; color: #856404; }
@@ -82,6 +87,8 @@ tr.risk-high td { background-color: #ffe5b4; color: #7a4100; }
 tr.risk-critical td { background-color: #f8d7da; color: #721c24; }
 tr.risk-low td:hover, tr.risk-moderate td:hover, tr.risk-high td:hover, tr.risk-critical td:hover { filter: brightness(0.98); }
 td.picked, .picked { font-weight: 700; }
+th.right { text-align: right; }
+td.right { text-align: right; }
 
 /* ── Controls ─────────────────────────────────────────────────────── */
 .control { margin: 0.75rem 0; }
