@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T00:22:46.954154+00:00",
-  "source_revision": "9316c422d3c6a513072ef2b1f44cd06f90f7acb7",
+  "generated_at": "2026-12-15T03:29:07.684474+00:00",
+  "source_revision": "f628318eb8c3be4a5de5727731ad111cda9f1895",
   "league": {
     "key": "epl",
     "display_name": "Premier League",
@@ -40,12 +40,12 @@
     "model-lab": {
       "url": "/data/model-lab.json",
       "bytes": 2443,
-      "sha256": "ec9a29e3c5b8ff75c74ead712ca03b2b7681eda44723222fa1fd4a200211b6f6"
+      "sha256": "3b8234c7f4571cd84c808f9ee04319b828e2fec4c24e86e20f3855394303ca4e"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 1494,
-      "sha256": "22d59ec1565e8895ff49ceb2efedfd2422e609014c40ed170b48c8d9ebefb009"
+      "sha256": "e890ce980926c27a907523edb2d648ef55e7507d1ec295c80132a2a064d3b717"
     },
     "teams": {
       "url": "/data/teams.json",
