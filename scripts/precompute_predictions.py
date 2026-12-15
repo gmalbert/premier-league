@@ -4,21 +4,42 @@ from __future__ import annotations
 
 from pathlib import Path
 import pickle
+import sys
 
 import numpy as np
 import pandas as pd
 
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from config import LEAGUE_CONFIG  # noqa: E402
 from pitch_oracle_core import (
     FeatureContract,
+    add_weather_features,
     build_prediction_frame,
     build_upcoming_feature_matrix,
 )
 
 
-ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data_files"
 MODELS = ROOT / "models"
 PRECOMPUTED = ROOT / "precomputed"
+
+
+def clear_unavailable_weather_defaults(frame: pd.DataFrame) -> pd.DataFrame:
+    """Do not present the weather fallback's zero rain as a real forecast."""
+    required = {"Temperature", "Humidity", "WindSpeed", "Precipitation"}
+    if not required.issubset(frame.columns):
+        return frame
+    result = frame.copy()
+    missing_measurements = result[["Temperature", "Humidity", "WindSpeed"]].isna().all(axis=1)
+    description = result.get(
+        "WeatherDescription", pd.Series("", index=result.index, dtype=str)
+    ).fillna("").astype(str).str.strip()
+    unavailable = missing_measurements & description.isin(("", "Unknown"))
+    result.loc[unavailable, "Precipitation"] = pd.NA
+    return result
 
 
 def generate() -> Path:
@@ -36,6 +57,19 @@ def generate() -> Path:
 
     historical = pd.read_csv(historical_path, sep="\t")
     upcoming = pd.read_csv(fixtures_path)
+    if LEAGUE_CONFIG.sources.weather and LEAGUE_CONFIG.stadium_coordinates:
+        upcoming = add_weather_features(
+            upcoming,
+            cache_file=f"weather_cache_{LEAGUE_CONFIG.key}.csv",
+            stadium_map={team: team for team in LEAGUE_CONFIG.stadium_coordinates},
+            stadium_coords={
+                team: {"lat": coordinates[0], "lon": coordinates[1]}
+                for team, coordinates in LEAGUE_CONFIG.stadium_coordinates.items()
+            },
+            data_dir=DATA,
+            timezone=LEAGUE_CONFIG.sources.weather_timezone,
+        )
+        upcoming = clear_unavailable_weather_defaults(upcoming)
     contract = FeatureContract.load(contract_path)
     with model_path.open("rb") as stream:
         model = pickle.load(stream)
