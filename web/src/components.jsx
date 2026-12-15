@@ -174,7 +174,7 @@ export function useTheme(league) {
       root.style.setProperty(`--${key.replace(/_/g, "-")}`, value);
     }
     if (league.display_name) {
-      document.title = `Pitch Oracle · ${league.display_name}`;
+      document.title = league.display_name;
     }
   }, [league]);
 }
