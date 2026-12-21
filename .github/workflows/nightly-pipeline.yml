@@ -73,6 +73,9 @@ jobs:
         run: python -c "from track_predictions import validate_predictions; validate_predictions()"
 
       - name: Export best bets
+        env:
+          # Opt in only after verifying quota and permission to publish quotes.
+          ODDS_API_KEY: ${{ vars.EPL_ODDS_API_ENABLED == 'true' && secrets.ODDS_API_KEY || '' }}
         run: python scripts/export_best_bets.py
 
       # Freeze the semantic JSON payloads the React site serves. This runs
