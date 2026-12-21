@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
 import pickle
 import sys
@@ -42,7 +43,12 @@ def clear_unavailable_weather_defaults(frame: pd.DataFrame) -> pd.DataFrame:
     return result
 
 
-def generate() -> Path:
+def _no_live_weather(*args, **kwargs):
+    """Allow the core to join its last good cache without provider requests."""
+    return None
+
+
+def generate(*, cached_weather_only: bool = False) -> Path:
     historical_path = DATA / "combined_historical_data_with_calculations_new.csv"
     fixtures_path = DATA / "upcoming_fixtures.csv"
     model_path = MODELS / "ensemble_model.pkl"
@@ -68,6 +74,7 @@ def generate() -> Path:
             },
             data_dir=DATA,
             timezone=LEAGUE_CONFIG.sources.weather_timezone,
+            fetcher=_no_live_weather if cached_weather_only else None,
         )
         upcoming = clear_unavailable_weather_defaults(upcoming)
     contract = FeatureContract.load(contract_path)
@@ -86,4 +93,11 @@ def generate() -> Path:
 
 
 if __name__ == "__main__":
-    print(f"Wrote {generate()}")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--cached-weather-only",
+        action="store_true",
+        help="Reuse any saved weather without making live weather requests.",
+    )
+    args = parser.parse_args()
+    print(f"Wrote {generate(cached_weather_only=args.cached_weather_only)}")
