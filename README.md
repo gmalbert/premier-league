@@ -79,3 +79,8 @@ Exports require a future scheduled fixture today in league time, a forecast
 generated within 24 hours, one unambiguous team/kickoff match, and a
 complete bookmaker 1X2 market with a source timestamp within 30 minutes.
 Missing or failed prices produce no public picks.
+
+Live weather is optional. If the upcoming prediction build exceeds three
+minutes, nightly retries once using the last saved weather (or unknown values
+if uncached). The retry also has a three-minute deadline; other prediction
+errors still fail the job rather than publishing inconsistent artifacts.
