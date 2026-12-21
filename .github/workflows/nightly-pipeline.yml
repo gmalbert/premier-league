@@ -66,7 +66,16 @@ jobs:
         run: |
           python -m precompute_database
           python -m precompute_model_diagnostics
-          python scripts/precompute_predictions.py
+          prediction_exit=0
+          timeout --kill-after=10s 180s python -u scripts/precompute_predictions.py || prediction_exit=$?
+          case "$prediction_exit" in
+            0) ;;
+            124|137)
+              echo "::warning::EPL prediction build timed out with live weather; retrying with cached weather only"
+              timeout --kill-after=10s 180s python -u scripts/precompute_predictions.py --cached-weather-only
+              ;;
+            *) exit "$prediction_exit" ;;
+          esac
           python -m build_cache_manifest
 
       - name: Validate prediction history
