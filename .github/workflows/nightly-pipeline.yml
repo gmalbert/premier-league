@@ -66,13 +66,25 @@ jobs:
         run: |
           python -m precompute_database
           python -m precompute_model_diagnostics
-          python scripts/precompute_predictions.py
+          prediction_exit=0
+          timeout --kill-after=10s 180s python -u scripts/precompute_predictions.py || prediction_exit=$?
+          case "$prediction_exit" in
+            0) ;;
+            124|137)
+              echo "::warning::EPL prediction build timed out with live weather; retrying with cached weather only"
+              timeout --kill-after=10s 180s python -u scripts/precompute_predictions.py --cached-weather-only
+              ;;
+            *) exit "$prediction_exit" ;;
+          esac
           python -m build_cache_manifest
 
       - name: Validate prediction history
         run: python -c "from track_predictions import validate_predictions; validate_predictions()"
 
       - name: Export best bets
+        env:
+          # Opt in only after verifying quota and permission to publish quotes.
+          ODDS_API_KEY: ${{ vars.EPL_ODDS_API_ENABLED == 'true' && secrets.ODDS_API_KEY || '' }}
         run: python scripts/export_best_bets.py
 
       # Freeze the semantic JSON payloads the React site serves. This runs
