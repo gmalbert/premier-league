@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:50:36.881550+00:00",
-  "source_revision": "ecec131d75534e575f2b9cfd7caf14839bc8e91d",
+  "generated_at": "2026-12-22T14:57:55.304968+00:00",
+  "source_revision": "998a62b3644611b0bd29e42007bfb1c2992b97e7",
   "league": {
     "key": "epl",
     "display_name": "Premier League",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 9157,
-      "sha256": "ed36669c3694d5285dbe3631a9e4c9a80e04b32f941b24680b412536c69aafdd"
+      "bytes": 10056,
+      "sha256": "8b22af6822fd6f8bb859b8d45b7879c56d61ea8d3dec1e75c40634cfe17247e8"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 92350,
-      "sha256": "0e389f1efbc963ad517a0ce82669a000f38032414d6317e3be79fc1ef6ec4811"
+      "bytes": 101336,
+      "sha256": "f9f09c1934d9516bdf32f6b2f8c591032ca34b8da2c95a63f98c71e5d9c179fc"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 3074,
-      "sha256": "3995a748e9923c06f39bb79ed6c94ea0812cb6711f497c713386d6f7a54cbbd6"
+      "bytes": 3073,
+      "sha256": "8e7c8ce2b8c3f87992a9f41f4a25252fef78d655c86b04e1894e0fd456fd186c"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 780,
-      "sha256": "02ac5d304dfaf2ee6c49abe15fc09254e1559c337c6bc79a8651d9b5ac4cc3a6"
+      "bytes": 781,
+      "sha256": "5231a76d3eaca5cf8b56fbdac679b583832b7530e1c775334da93e1f95cc6280"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2439,
-      "sha256": "ec30a29b4bd816d168c1878d794fe9156c879f555962688f9afcd56748cca064"
+      "bytes": 2441,
+      "sha256": "699aec234b97a8f1ca47b0442fa8f99dbaa639ec2978f72b615303863b4cf515"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 1494,
-      "sha256": "5c6dada1f3f0ed0481b56b77e0d07a0bdeb388e08601be72de553937bf2130ea"
+      "sha256": "ce5800b8968fb2f105486e9c047226b4ba4dc271b012b298064193a4ebcd8f76"
     },
     "teams": {
       "url": "/data/teams.json",
