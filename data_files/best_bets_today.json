@@ -1,15 +1,15 @@
 {
   "meta": {
     "sport": "EPL",
-    "generated_at": "2026-12-25T14:46:13.239553+00:00",
+    "generated_at": "2026-12-26T14:07:57.660187+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "status": "no_picks",
-    "odds_status": "not_requested",
-    "notes": "No eligible scheduled EPL forecasts remain today.",
-    "forecast_count": 0,
+    "status": "pipeline_pending",
+    "odds_status": "not_configured",
+    "notes": "EPL forecasts are unpriced: no enabled The Odds API key.",
+    "forecast_count": 6,
     "priced_fixture_count": 0,
-    "unpriced_fixture_count": 0,
+    "unpriced_fixture_count": 6,
     "total_bets": 0,
     "tier_definition": "edge-v1",
     "lookahead_days": 0
