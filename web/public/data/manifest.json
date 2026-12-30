@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:47:15.881396+00:00",
-  "source_revision": "cdaddd36737b9a956dacdee590ee2be29c6888fb",
+  "generated_at": "2026-12-30T15:03:38.200300+00:00",
+  "source_revision": "8e113530124d4b6dbf28d20d3c4cc7227b164928",
   "league": {
     "key": "epl",
     "display_name": "Premier League",
@@ -19,13 +19,13 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 9858,
-      "sha256": "34064c6f6eab8adfafc648a07bcd18a5964dedebc41b7eb6a75797352ea01658"
+      "bytes": 9766,
+      "sha256": "3d443493ab5490a57d729fbeb98bd437b38263eb1c66e8b0cd9d177d08c38682"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 99140,
-      "sha256": "609e680a692c4ec1f82a448713c9caca2ed8915765dc353b82ac5a6cc204eae6"
+      "bytes": 98070,
+      "sha256": "c3b3ebcb58677f7cb44e52d17d59c4cfa61781d05ae68a898ce8de304a0cb0b9"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -40,12 +40,12 @@
     "model-lab": {
       "url": "/data/model-lab.json",
       "bytes": 2447,
-      "sha256": "41167dafc6367a451c8fe72f349c9740bb59f17c3cb4a3120cc8f05b2a6f13e0"
+      "sha256": "cc68e9c2332b87798370eac5d4476d010d0f945ba6914a6e154a7b0ff8c4bdc1"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 1494,
-      "sha256": "d9d3184457b19c28e5af5558866bde7649d79dfaaf6c880890031ccdcd492c1a"
+      "sha256": "77f9a323d8923a67e43f259611dafa4b5e95e5eb5707cac0a1bcb821b6e06e31"
     },
     "teams": {
       "url": "/data/teams.json",
