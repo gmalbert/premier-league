@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:03:38.200300+00:00",
-  "source_revision": "8e113530124d4b6dbf28d20d3c4cc7227b164928",
+  "generated_at": "2026-12-31T15:16:30.957519+00:00",
+  "source_revision": "1ee808f63b105bcf224401b711e98bc0f9848356",
   "league": {
     "key": "epl",
     "display_name": "Premier League",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 9766,
-      "sha256": "3d443493ab5490a57d729fbeb98bd437b38263eb1c66e8b0cd9d177d08c38682"
+      "bytes": 9058,
+      "sha256": "1f8aac8307f12cefc961bb9a02ccee9f35dd0c4a18bbdd9a7eba16f1a9f643ce"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 98070,
-      "sha256": "c3b3ebcb58677f7cb44e52d17d59c4cfa61781d05ae68a898ce8de304a0cb0b9"
+      "bytes": 90924,
+      "sha256": "9c16e1d4db9cdd2479c9ea86333677d5e26204d902eb2797466da651d743bb3d"
     },
     "standings": {
       "url": "/data/standings.json",
       "bytes": 3074,
-      "sha256": "4131547737f4d5240925351347b56f8fa70bbbd0eec6a8438768acb489567335"
+      "sha256": "dd0b8984bb961d9a57a7e8e717d98da8d296f9407861560101a54d37b8323e76"
     },
     "statistics": {
       "url": "/data/statistics.json",
-      "bytes": 782,
-      "sha256": "bbc08de45dc213fc92daaef3b9c51f4d8c12fb6242f05e4eacac6f1c3468240f"
+      "bytes": 780,
+      "sha256": "c5f5c743fc544750db523e10abdce3fc3bed034d92e0969ca049779ef8fb97bc"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2447,
-      "sha256": "cc68e9c2332b87798370eac5d4476d010d0f945ba6914a6e154a7b0ff8c4bdc1"
+      "bytes": 2448,
+      "sha256": "817b283be2cd8f0677c5bf8299ed90fddec5093b04cf649a29d2a9b59711484f"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 1494,
-      "sha256": "77f9a323d8923a67e43f259611dafa4b5e95e5eb5707cac0a1bcb821b6e06e31"
+      "sha256": "e505163794fa82d2f843b5b3bb1975ec50b64196af66866eb29f55639f112e03"
     },
     "teams": {
       "url": "/data/teams.json",

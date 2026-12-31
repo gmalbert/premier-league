@@ -29,23 +29,23 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 4.052000045776367,78.0,2.0999999046325684,0.0,Light drizzle,Light drizzle,Newcastle_2026-12-30,Newcastle
 6.932499885559082,73.0,3.299999952316284,0.0,Light drizzle,Light drizzle,Aston Villa_2026-12-30,Aston Villa
 7.584499835968018,79.0,2.9000000953674316,0.0,Light drizzle,Light drizzle,Ipswich Town_2026-12-30,Ipswich Town
-2.2945001125335693,82.0,2.5,0.0,Light drizzle,Light drizzle,Leeds_2027-01-01,Leeds
-4.145999908447266,82.0,3.5999999046325684,0.0,Overcast,Overcast,Brighton_2027-01-02,Brighton
-5.497499942779541,76.0,3.799999952316284,0.0,Overcast,Overcast,Arsenal_2027-01-02,Arsenal
-5.578000068664551,75.0,3.5999999046325684,0.0,Overcast,Overcast,Brentford_2027-01-02,Brentford
-4.693999767303467,74.0,4.699999809265137,0.0,Moderate drizzle,Moderate drizzle,Liverpool_2027-01-02,Liverpool
-4.540500164031982,75.0,3.700000047683716,0.0,Overcast,Overcast,Nott'm Forest_2027-01-02,Nott'm Forest
-4.874500274658203,78.0,12.100000381469727,0.20000000298023224,Dense drizzle,Dense drizzle,Sunderland_2027-01-02,Sunderland
-5.2220001220703125,81.0,3.700000047683716,0.0,Overcast,Overcast,Bournemouth_2027-01-02,Bournemouth
-2.8239998817443848,59.0,2.299999952316284,0.0,Overcast,Overcast,Chelsea_2027-01-03,Chelsea
-4.019499778747559,73.0,3.4000000953674316,0.10000000149011612,Light drizzle,Light drizzle,Man City_2027-01-03,Man City
-4.847499847412109,89.0,2.200000047683716,0.0,Moderate drizzle,Moderate drizzle,Arsenal_2027-01-05,Arsenal
-3.495999813079834,92.0,3.0,0.0,Slight rain,Slight rain,Brighton_2027-01-05,Brighton
-6.874000072479248,86.0,4.199999809265137,0.10000000149011612,Slight rain,Slight rain,Everton_2027-01-05,Everton
-4.190500259399414,93.0,3.200000047683716,0.0,Moderate drizzle,Moderate drizzle,Nott'm Forest_2027-01-05,Nott'm Forest
-2.624500036239624,91.0,4.300000190734863,0.0,Moderate drizzle,Moderate drizzle,Sunderland_2027-01-05,Sunderland
-5.7285003662109375,88.8270034790039,2.915476083755493,0.10000000149011612,Light drizzle,Light drizzle,Crystal Palace_2027-01-06,Crystal Palace
-6.034499645233154,87.00428009033203,2.722590684890747,0.10000000149011612,Light drizzle,Light drizzle,Fulham_2027-01-06,Fulham
-5.436500072479248,85.12361145019531,3.651369571685791,0.10000000149011612,Light drizzle,Light drizzle,Ipswich Town_2027-01-06,Ipswich Town
-3.5235002040863037,79.57737731933594,4.208621978759766,0.0,Light drizzle,Light drizzle,Leeds_2027-01-06,Leeds
-2.4630000591278076,89.50639343261719,3.992492914199829,0.5,Slight snow showers,Slight snow showers,Man United_2027-01-07,Man United
+2.8339998722076416,82.0,4.400000095367432,0.0,Light drizzle,Light drizzle,Leeds_2027-01-01,Leeds
+3.0959999561309814,88.0,3.700000047683716,0.0,Light drizzle,Light drizzle,Brighton_2027-01-02,Brighton
+3.24750018119812,86.0,2.5,0.0,Moderate drizzle,Moderate drizzle,Arsenal_2027-01-02,Arsenal
+3.4780001640319824,85.0,2.5,0.0,Moderate drizzle,Moderate drizzle,Brentford_2027-01-02,Brentford
+3.444000005722046,77.0,3.4000000953674316,0.0,Moderate drizzle,Moderate drizzle,Liverpool_2027-01-02,Liverpool
+3.5904998779296875,72.0,3.5,0.0,Overcast,Overcast,Nott'm Forest_2027-01-02,Nott'm Forest
+4.374500274658203,68.0,7.400000095367432,0.0,Moderate drizzle,Moderate drizzle,Sunderland_2027-01-02,Sunderland
+4.021999835968018,85.0,3.9000000953674316,0.0,Light drizzle,Light drizzle,Bournemouth_2027-01-02,Bournemouth
+3.7739999294281006,81.0,2.299999952316284,0.0,Moderate drizzle,Moderate drizzle,Chelsea_2027-01-03,Chelsea
+3.619499921798706,88.0,2.0,0.20000000298023224,Moderate drizzle,Moderate drizzle,Man City_2027-01-03,Man City
+9.34749984741211,87.0,3.799999952316284,0.0,Light drizzle,Light drizzle,Arsenal_2027-01-05,Arsenal
+9.345999717712402,93.0,4.5,0.0,Light drizzle,Light drizzle,Brighton_2027-01-05,Brighton
+8.824000358581543,76.0,6.699999809265137,0.0,Light drizzle,Light drizzle,Everton_2027-01-05,Everton
+8.89050006866455,83.0,5.900000095367432,0.0,Light drizzle,Light drizzle,Nott'm Forest_2027-01-05,Nott'm Forest
+7.624500274658203,72.0,7.599999904632568,0.0,Light drizzle,Light drizzle,Sunderland_2027-01-05,Sunderland
+7.4019999504089355,89.0,2.9000000953674316,0.30000001192092896,Moderate drizzle,Moderate drizzle,Crystal Palace_2027-01-06,Crystal Palace
+7.458499908447266,89.0,2.5,0.30000001192092896,Moderate drizzle,Moderate drizzle,Fulham_2027-01-06,Fulham
+6.556000232696533,86.0,4.0,0.0,Dense drizzle,Dense drizzle,Ipswich Town_2027-01-06,Ipswich Town
+6.54449987411499,78.0,3.700000047683716,0.0,Light drizzle,Light drizzle,Leeds_2027-01-06,Leeds
+9.71299934387207,96.04751586914062,2.1242644786834717,0.5,Moderate drizzle,Moderate drizzle,Man United_2027-01-07,Man United

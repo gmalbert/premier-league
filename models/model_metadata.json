@@ -43,11 +43,11 @@
   ],
   "feature_count": 38,
   "split_strategy": "chronological_train_calibration_test",
-  "train_rows": 1012,
-  "calibration_rows": 338,
+  "train_rows": 1019,
+  "calibration_rows": 341,
   "test_rows": 340,
   "calibration_method": "temperature_scaling",
   "production_model": "regularized_multinomial_logistic_regression",
   "release_gate": "beats_training_class_prior_on_log_loss_and_brier",
-  "generated_at": "2026-12-30T15:03:22.170200+00:00"
+  "generated_at": "2026-12-31T15:16:16.117569+00:00"
 }
